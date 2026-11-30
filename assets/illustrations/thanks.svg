@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0 0 H520 L640 640 H0Z" fill="#f6a3b5" stroke="none"/>
+  <path d="M520 0 L640 640" stroke="#ef3232" stroke-width="14"/>
+  <!-- window -->
+  <rect x="40" y="40" width="200" height="220" fill="#4aa3d8"/><path d="M60 170 C80 140 120 150 130 170 C150 150 190 160 190 190 L60 190Z" fill="#fdf8ee"/><line x1="140" y1="40" x2="140" y2="260"/><line x1="40" y1="150" x2="240" y2="150"/>
+  <path d="M60 70 l4 10 10 2 -8 7 2 10 -8 -5 -8 5 2 -10 -8 -7 10 -2Z" fill="#f6b21b" stroke-width="2"/>
+  <!-- posters -->
+  <rect x="290" y="50" width="120" height="150" fill="#fdf8ee" transform="rotate(4 350 125)"/><text x="350" y="110" font-family="Arial Black,Arial" font-size="28" fill="#ef3232" stroke="none" text-anchor="middle" transform="rotate(4 350 125)">REELS</text><path d="M330 140 L360 156 L330 172Z" fill="#111" transform="rotate(4 350 125)"/>
+  <rect x="420" y="90" width="80" height="110" fill="#f6b21b" transform="rotate(-6 460 145)"/><path d="M440 170 L455 150 L470 160 L490 120" stroke-width="5" transform="rotate(-6 460 145)"/>
+  <!-- desk -->
+  <path d="M60 420 L560 420 L600 470 L40 470Z" fill="#f6b21b"/>
+  <rect x="70" y="470" width="120" height="150" fill="#4aa3d8"/><rect x="88" y="490" width="84" height="40" fill="#f6a3b5"/><line x1="112" y1="510" x2="148" y2="510"/>
+  <rect x="440" y="470" width="120" height="150" fill="#ef3232"/><rect x="458" y="490" width="84" height="40" fill="#f6a3b5"/><line x1="482" y1="510" x2="518" y2="510"/>
+  <!-- laptop -->
+  <path d="M300 300 L470 300 L470 410 L300 410Z" fill="#4aa3d8"/><rect x="314" y="314" width="142" height="82" fill="#7b5cff" stroke-width="3"/>
+  <path d="M330 380 L360 350 L385 365 L440 326" stroke="#fdf8ee" stroke-width="5"/>
+  <path d="M280 410 L490 410 L500 424 L270 424Z" fill="#111"/>
+  <!-- megaphone -->
+  <g transform="rotate(-16 200 360)"><path d="M150 330 L250 290 L250 420 L150 380Z" fill="#ef3232"/><rect x="120" y="330" width="34" height="50" fill="#fdf8ee"/><path d="M140 380 L150 420 L172 412 L164 384" fill="#111"/>
+    <path d="M270 320 Q290 355 270 390" stroke-width="5"/><path d="M290 300 Q320 355 290 410" stroke-width="5"/></g>
+  <!-- notification bubbles -->
+  <g transform="translate(70 290)"><rect width="110" height="44" rx="22" fill="#fdf8ee"/><path d="M26 30 C12 20 16 8 26 14 C36 8 40 20 26 30Z" fill="#ef3232"/><text x="72" y="29" font-family="Arial" font-weight="700" font-size="16" fill="#111" stroke="none" text-anchor="middle">+1,062%</text></g>
+  <g transform="translate(400 220)"><circle r="26" cx="26" cy="26" fill="#ef3232"/><text x="26" y="33" font-family="Arial Black,Arial" font-size="20" fill="#fdf8ee" stroke="none" text-anchor="middle">9+</text></g>
+  <!-- coffee -->
+  <path d="M500 360 L536 360 L530 420 L506 420Z" fill="#fdf8ee"/><rect x="503" y="378" width="30" height="14" fill="#4aa3d8" stroke="none"/>
+  <path d="M600 560 Q605 572 616 576 Q605 580 600 592 Q595 580 584 576 Q595 572 600 560Z" fill="#111" stroke="none"/>
+</svg>

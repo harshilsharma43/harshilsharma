@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshil Sharma – CV</title>
+<meta name="description" content="CV of Harshil Sharma, content creator, social media and growth marketer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2ea;--fg:#141414;--dim:rgba(20,20,20,.66);--faint:rgba(20,20,20,.45);--line:rgba(20,20,20,.1);
+  --cobalt:#2b44ff;--lime:#c8f560;--lilac:#c9b8ff;--mint:#a8ecd2;--butter:#ffe27a;--pink:#ffc2de;
+  --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;--serif:"Playfair Display",Georgia,serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:light}}
+:root[data-theme="dark"]{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 13.5px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+em{font-family:var(--serif);font-style:italic;font-weight:400}
+a{color:inherit;text-decoration:none}
+.top{max-width:900px;margin:0 auto;padding:24px 16px 0;display:flex;justify-content:space-between;gap:12px}
+.top a,.top button{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 13px/1 var(--sans);color:var(--fg);cursor:pointer}
+.top button{background:var(--fg);color:#fff;border-color:var(--fg)}
+.page{max-width:900px;margin:20px auto 56px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(20,20,20,.4)}
+.hd{background:var(--cobalt);color:#fff;padding:40px 44px 34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;position:relative;overflow:hidden}
+.hd::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#7a3dff,transparent 70%);opacity:.7}
+.mono{width:92px;height:92px;border-radius:50%;background:var(--lime);color:var(--fg);display:grid;place-items:center;font:700 34px/1 var(--sans);letter-spacing:-.04em;position:relative;z-index:1}
+.hd h1{margin:0;font:700 clamp(36px,5vw,54px)/.95 var(--sans);letter-spacing:-.05em;position:relative;z-index:1}
+.hd h1 em{color:var(--butter)}
+.hd p{margin:10px 0 0;font:500 15px/1.3 var(--sans);color:rgba(255,255,255,.82);position:relative;z-index:1}
+.contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:1}
+.contact a,.contact span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.14);font:500 12px/1 var(--sans)}
+.body{display:grid;grid-template-columns:1fr 250px}
+.main{padding:34px 40px 40px}
+.side{padding:34px 28px 40px;background:#faf7f1;border-left:1px solid var(--line)}
+h2{margin:28px 0 12px;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt);display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.main h2:first-child,.side h2:first-child{margin-top:0}
+.profile{margin:0;font:400 16px/1.5 var(--sans);letter-spacing:-.01em}
+.profile em{color:var(--cobalt);font-size:1.05em}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.kpis div{border-radius:16px;padding:14px}
+.kpis b{display:block;font:700 26px/1 var(--sans);letter-spacing:-.04em}
+.kpis span{display:block;margin-top:6px;font-size:11.5px;line-height:1.3;color:rgba(20,20,20,.7)}
+.job{margin-bottom:18px}
+.job .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.job h3{margin:0;font:600 16px/1.2 var(--sans);letter-spacing:-.02em}
+.job time{flex:none;padding:4px 9px;border-radius:999px;background:rgba(20,20,20,.06);font:500 11px/1 var(--sans);color:var(--dim);font-variant-numeric:tabular-nums}
+.job .co{margin:3px 0 8px;color:var(--cobalt);font-weight:500;font-size:13px}
+.job h4{margin:10px 0 4px;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+ul{margin:0;padding-left:16px}
+li{margin:0 0 4px;color:var(--dim)}
+li::marker{color:var(--cobalt)}
+li b{color:var(--fg);font-weight:600}
+.edu{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.edu span:last-child{color:var(--faint);flex:none;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{padding:6px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font:500 11.5px/1 var(--sans)}
+.chips span:nth-child(4n+1){background:var(--lime);border-color:transparent}
+.chips span:nth-child(4n+3){background:var(--lilac);border-color:transparent}
+.tool{margin:0 0 10px;font-size:12.5px;color:var(--dim)}
+.tool b{display:block;color:var(--fg);font-weight:600;font-size:12px;margin-bottom:2px}
+.lang{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line)}
+.lang span:last-child{color:var(--faint)}
+.side p{margin:0;color:var(--dim);font-size:12.5px}
+@media (max-width:760px){.body{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid var(--line)}.hd{grid-template-columns:1fr;padding:32px 24px}.main,.side{padding:28px 22px}.kpis{grid-template-columns:1fr}.page{border-radius:20px}}
+@media print{
+  body{background:#fff;font-size:11.5px}.top{display:none}.page{margin:0;max-width:none;border-radius:0;box-shadow:none}
+  .hd{padding:26px 30px}.main{padding:22px 26px}.side{padding:22px 18px}h2{margin-top:16px}.job{margin-bottom:10px;break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:0}
+}
+</style>
+</head>
+<body>
+<div class="top"><a href="index.html">← Back to portfolio</a><button onclick="print()">Save as PDF</button></div>
+<article class="page">
+  <header class="hd">
+    <div class="mono" aria-hidden="true">HS</div>
+    <div>
+      <h1>Harshil <em>Sharma</em></h1>
+      <p>Content Creator · Social Media &amp; Growth Marketer</p>
+      <div class="contact">
+        <a href="tel:+919650141806">+91 96501 41806</a>
+        <a href="mailto:Harshilsharma43@gmail.com">Harshilsharma43@gmail.com</a>
+        <span>Ghaziabad, Uttar Pradesh</span>
+        <a href="https://linkedin.com/in/harshil-sharma-104649240" target="_blank" rel="noopener">linkedin.com/in/harshil-sharma-104649240</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="body">
+    <div class="main">
+      <h2>Profile</h2>
+      <p class="profile">Storyteller turned growth marketer. I started in a newsroom, learned to make reels people <em>actually stop for,</em> and now build content, ads and AI-powered workflows that turn attention into leads. Journalism-trained, camera-ready, bilingual, and happiest when a good idea ships fast.</p>
+      <div class="kpis">
+        <div style="background:var(--lime)"><b>65–70%</b><span>engagement growth at Aume Home</span></div>
+        <div style="background:var(--lilac)"><b>30–40</b><span>posts published every month</span></div>
+        <div style="background:var(--butter)"><b>4+ yrs</b><span>across media, agency &amp; brand roles</span></div>
+      </div>
+
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="r"><h3>Growth Creator</h3><time>07/2026 – Present</time></div>
+        <p class="co">Heptley Webworks · Web design &amp; digital growth for local businesses</p>
+        <h4>Content &amp; social</h4>
+        <ul>
+          <li>Run Heptley's social presence across Instagram, LinkedIn and X: content calendars, carousels, posts and scheduling.</li>
+          <li>Wrote and produced the <i>“Meri Dukaan, Ab Online”</i> video series for local shop owners, plus festive campaign videos.</li>
+          <li>Built an AI-assisted video workflow with Claude and AI tools for scripting, captions, music and editing, so the team ships reels faster.</li>
+        </ul>
+        <h4>Ads, leads &amp; sales enablement</h4>
+        <ul>
+          <li>Ran Meta ad tests for a multi-city lead campaign and set up WhatsApp automation on DoubleTick (templates, AI sales agent, keyword-triggered lead flows).</li>
+          <li>Tested and improved the Imatic AI voice calling agent for sales outreach, reviewing call recordings to sharpen the pitch.</li>
+          <li>Wrote the sales pitch, field training plan, ads-pilot playbook and a 90-day go-to-market plan for website care plans.</li>
+        </ul>
+        <h4>Operations &amp; people</h4>
+        <ul>
+          <li>Led new-office branding and company events: office-opening pooja, Diwali, team games, Fun Fridays.</li>
+          <li>Interviewed and onboarded social media, video and photography interns, and managed vendors and tool rollouts.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="r"><h3>Senior Social Media Executive</h3><time>10/2023 – 2026</time></div>
+        <p class="co">Aume Home · New Delhi</p>
+        <ul>
+          <li>Led brand visuals and content strategy, and owned every social media account plus the brand website.</li>
+          <li>Published 30–40 posts a month, growing engagement by <b>65–70%</b>.</li>
+          <li>Ran camera shoots, edited reels and videos, designed marketing creatives and managed campaign data.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="r"><h3>Social Media Executive</h3><time>08/2022 – 07/2023</time></div>
+        <p class="co">Roy Digital Marketing · Noida</p>
+        <ul>
+          <li>Created content and handled social posting for clients' digital marketing campaigns.</li>
+          <li>Wrote creative scripts and did the market research that shaped campaign direction.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="r"><h3>Editorial Intern</h3><time>06/2022 – 07/2022</time></div>
+        <p class="co">Dainik Jagran · Ghaziabad</p>
+        <ul><li>Health desk and event coverage: field reporting and news writing on deadline.</li></ul>
+      </div>
+
+      <h2>Education</h2>
+      <div class="edu"><span><b>B.A. Journalism &amp; Mass Communication</b> · Dev Sanskriti University, Haridwar</span><span>2020–2023</span></div>
+      <div class="edu"><span>HSC · Ingraham Inter College, Ghaziabad</span><span>2020</span></div>
+      <div class="edu"><span>SSC · Ingraham Inter College, Ghaziabad</span><span>2018</span></div>
+
+      <h2>Highlights</h2>
+      <ul>
+        <li>Ran the university's <b>@jmcdsvv</b> Instagram with daily content, boosting engagement and reach a lot.</li>
+        <li>Led a two-year video project as camera operator, anchor and researcher.</li>
+        <li>Wrote and edited articles for the <i>Sanskrit Samachar</i> quarterly magazine. Scriptwriter and voice-over artist for many videos.</li>
+      </ul>
+    </div>
+
+    <aside class="side">
+      <h2>Core skills</h2>
+      <div class="chips"><span>Content Strategy</span><span>Social Media Management</span><span>Copy &amp; Scriptwriting (EN/HI)</span><span>Video Production</span><span>AI Video Workflows</span><span>Meta Ads</span><span>Lead Generation</span><span>WhatsApp Automation</span><span>Brand Communication</span><span>Go-to-Market Planning</span><span>Event Management</span><span>Voice-over (EN/HI)</span></div>
+
+      <h2>Toolkit</h2>
+      <p class="tool"><b>Edit &amp; design</b>Premiere Pro, DaVinci Resolve, CapCut, Filmora, InShot, Canva</p>
+      <p class="tool"><b>360° &amp; camera</b>Insta360, Momento360</p>
+      <p class="tool"><b>AI</b>Claude, ChatGPT, Gemini, HeyGen, Picsart</p>
+      <p class="tool"><b>Marketing</b>Meta Business Suite, DoubleTick, Imatic (AI voice calling)</p>
+      <p class="tool"><b>Workplace</b>MS Office, Google Drive, Kredily</p>
+
+      <h2>Languages</h2>
+      <div class="lang"><span>English</span><span>Fluent</span></div>
+      <div class="lang"><span>Hindi</span><span>Native</span></div>
+
+      <h2>Beyond work</h2>
+      <p>Nature photography · Research writing · Podcasts · Hunting down great coffee shops and creative spaces</p>
+    </aside>
+  </div>
+</article>
+</body>
+</html>

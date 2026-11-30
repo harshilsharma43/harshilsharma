@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harshil Sharma — Creative Portfolio 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121212;--paper:#ececea;--olive:#8ba432;--mustard:#ecae0f;--maroon:#7a1d20;--teal:#0d5a5a;--teal-d:#0b3b3d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:"Inter Tight",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.t{letter-spacing:-.055em;font-weight:700;line-height:.95}
+.it{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+section{position:relative}
+
+.mq{overflow:hidden;white-space:nowrap;padding:clamp(18px,2.4vw,34px) 0;background:var(--paper);color:var(--ink)}
+.mq.dk{background:#1b1b1b;color:#fff}
+.mq .tr{display:inline-flex;gap:clamp(24px,3vw,48px);animation:mq 38s linear infinite;font-size:clamp(22px,2.6vw,44px);letter-spacing:-.04em}
+.mq b{font-weight:800}.mq span{font-weight:400}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:28px clamp(20px,2.4vw,40px);font-size:clamp(14px,1.3vw,22px);font-weight:500;position:relative;z-index:3}
+.top .li{display:flex;align-items:center;gap:2px;font-weight:700}
+.top .li i{font-style:normal;background:#fff;color:var(--ink);border-radius:4px;padding:0 5px;font-weight:900}
+.stage{flex:1;position:relative;min-height:680px}
+.stage .ph{position:absolute;object-fit:cover}
+.ph1{left:21%;top:0;width:17.5%;aspect-ratio:3/4.3}
+.ph2{left:53%;top:5%;width:17%;aspect-ratio:3/4.2;filter:grayscale(1) contrast(1.1)}
+.ph3{left:74%;top:52%;width:18%;aspect-ratio:3/4}
+.big{position:absolute;left:-.04em;bottom:-.14em;font-size:clamp(110px,21.5vw,400px);color:#ececea;z-index:2;pointer-events:none;letter-spacing:-.075em;font-weight:600;line-height:.8}
+.role{position:absolute;left:59%;top:41%;z-index:3;font-weight:700;font-size:clamp(20px,2.5vw,44px);letter-spacing:-.03em}
+.ct{position:absolute;left:73%;top:13%;z-index:3;display:grid;gap:14px;font-size:clamp(14px,1.3vw,22px);font-weight:600}
+.ct a{display:flex;align-items:center;gap:12px}
+.ct svg{width:1.5em;height:1.5em;background:#fff;border-radius:50%;padding:.32em;fill:var(--ink);flex:none}
+
+.love{padding:clamp(60px,8vw,120px) clamp(20px,5vw,90px) 40px;text-align:center}
+.love h2{font-size:clamp(48px,7vw,124px);position:relative;z-index:2}
+.lg{display:grid;grid-template-columns:1fr minmax(260px,31vw) 1fr;gap:clamp(20px,3vw,60px);align-items:stretch;margin-top:-.32em;text-align:left}
+.lg img{width:100%;height:100%;min-height:520px;object-fit:cover}
+.col{display:flex;flex-direction:column;justify-content:space-around;gap:40px;font-size:clamp(20px,2.3vw,40px)}
+.col p{max-width:13em}
+.col.l p:nth-child(2){margin-left:-1.4em}
+.col.r p:nth-child(2){margin-left:-1.6em}
+.plat{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.plat span{font-size:.45em;font-weight:700;border:2px solid #fff;border-radius:999px;padding:4px 14px;letter-spacing:-.02em}
+.foot{font-size:15px;font-weight:700;margin-top:60px}.foot span{font-weight:400}
+
+.toc-h{background:var(--paper);color:var(--ink);display:grid;grid-template-columns:clamp(80px,13vw,240px) 1fr;align-items:center;padding:clamp(24px,3vw,44px) clamp(20px,3.6vw,64px);font-size:clamp(44px,5.6vw,100px)}
+.row{display:grid;grid-template-columns:clamp(80px,13vw,240px) 1.4fr 1fr;gap:24px;align-items:center;padding:clamp(40px,5vw,80px) clamp(20px,3.6vw,64px);border-bottom:2px solid #555;transition:background .3s}
+.row:hover{background:#1c1c1c}
+.row .n{font-size:clamp(48px,5.4vw,96px)}
+.row h3{font-size:clamp(40px,5.4vw,96px)}
+.row p{font-size:clamp(13px,1.1vw,19px);text-transform:uppercase;letter-spacing:-.03em;line-height:1.35;font-weight:500}
+.row p b{font-weight:800}
+
+.case{background:#fff;color:var(--ink)}
+.logo{display:flex;flex-direction:column;align-items:center;padding:44px 0 36px}
+.logo .mk{width:64px;height:64px;border:3px solid var(--ink);border-radius:12px 12px 4px 4px;display:grid;place-items:center;font-weight:900;font-size:30px}
+.logo b{margin-top:10px;font-size:18px;letter-spacing:.14em;font-weight:800}
+.logo small{font-size:9px;letter-spacing:.5em}
+.brief{background:var(--paper);display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(30px,5vw,90px);padding:clamp(40px,5vw,80px) clamp(20px,7vw,140px);border-bottom:2px solid #6a6a6a}
+.brief h2{font-size:clamp(36px,4vw,70px)}
+.brief p{font-size:clamp(17px,1.7vw,30px);letter-spacing:-.035em;line-height:1.15;margin-bottom:.5em}
+.brief b{font-weight:800}
+.show{background:var(--paper);display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,90px);align-items:end;padding:clamp(50px,6vw,100px) clamp(20px,7vw,140px)}
+.lab{font-size:clamp(18px,1.7vw,28px);letter-spacing:-.04em;line-height:.95}
+.phone{width:clamp(220px,19vw,340px);border:10px solid #2b2326;border-radius:44px;background:#111;padding:44px 0 14px;position:relative;box-shadow:0 30px 60px #0003;overflow:hidden}
+.phone:before{content:"";position:absolute;top:12px;left:50%;width:80px;height:22px;background:#2b2326;border-radius:20px;transform:translateX(-50%)}
+.phone .hd{display:flex;justify-content:space-between;color:#fff;font-size:13px;padding:0 14px 10px;font-weight:600}
+.phone .hd span:last-child{background:#333;border-radius:6px;padding:1px 8px;font-size:11px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid3 img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:640px}
+.stories>div{aspect-ratio:9/14;overflow:hidden;border-radius:8px;cursor:zoom-in;background:#ddd}
+.crop{width:100%;height:100%;overflow:hidden}
+.crop img{height:100%;width:auto;max-width:none;transform:translateX(calc(var(--i)*-25%))}
+.stories .lab{grid-column:1/-1;text-align:center}
+
+.dark{background:#000;padding:clamp(60px,7vw,110px) clamp(20px,15vw,290px) clamp(30px,3vw,50px);font-size:clamp(16px,1.6vw,28px);line-height:1.3}
+.dark h4{font-weight:700;font-size:1.1em}
+.full{position:relative;min-height:90vh;overflow:hidden}
+.full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.full .cap{position:absolute;left:17%;top:46%;display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.full .cap b{font-size:clamp(40px,5.2vw,92px)}.full .cap span{font-size:clamp(22px,2.7vw,48px);font-weight:300;letter-spacing:-.05em}
+.full .tag{position:absolute;right:12%;top:15%;font-size:clamp(28px,3.5vw,60px);line-height:1}
+.full .sig{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);white-space:nowrap}
+.full .sig b{font-size:clamp(26px,3vw,50px)}.full .sig span{font-size:clamp(16px,1.6vw,28px);font-weight:300;letter-spacing:-.04em;margin-left:12px}
+.duo{background:#fff;color:#fff;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;min-height:90vh}
+.poster{position:relative;margin:clamp(30px,6vw,120px);aspect-ratio:3/3.8;overflow:hidden}
+.poster img{width:100%;height:100%;object-fit:cover}
+.poster small{position:absolute;top:28px;width:100%;text-align:center;font-size:12px;font-weight:700}
+.poster h5{position:absolute;left:8%;top:30%;font-size:clamp(28px,3vw,52px);line-height:.95;text-shadow:0 2px 20px #0006}
+.poster .nm{position:absolute;bottom:40px;width:100%;text-align:center;font-weight:600;font-size:20px;letter-spacing:-.04em}
+.duo>img{width:100%;height:100%;object-fit:cover}
+
+.reels{background:#000;padding:clamp(60px,6vw,90px) clamp(20px,15vw,290px)}
+.reels>p{font-size:clamp(17px,1.6vw,28px);margin-bottom:50px}
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.reel{position:relative;aspect-ratio:9/16;background:#111;overflow:hidden;cursor:pointer}
+.reel video{width:100%;height:100%;object-fit:cover;filter:brightness(.6);transition:filter .3s}
+.reel.on video{filter:none}
+.reel i{position:absolute;left:50%;top:50%;width:64px;height:64px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);pointer-events:none;transition:opacity .3s}
+.reel i:after{content:"";position:absolute;left:25px;top:19px;border-left:20px solid #111;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.reel.on i{opacity:0}
+
+.band{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh;overflow:hidden}
+.olive{background:var(--olive)}
+.band h2{font-size:clamp(56px,6.6vw,120px);padding-left:clamp(20px,10vw,190px)}
+.band h2 .it{display:block;font-size:.82em;line-height:1;margin-top:.05em}
+.cut{justify-self:end;width:min(100%,560px);transform:rotate(-6deg) translate(40px,20px);border:16px solid #fff;border-radius:34px 34px 34px 120px;overflow:hidden;box-shadow:0 20px 40px #0003}
+.cut img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mustard{background:var(--mustard);padding:clamp(70px,8vw,130px) clamp(20px,7vw,140px)}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,5vw,100px);align-items:center}
+.post{background:#fff;color:#111;border-radius:22px;padding:18px 18px 22px}
+.post.mid{transform:scale(1.1)}
+.post .u{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;margin-bottom:12px}
+.post .u i{width:26px;height:26px;border-radius:50%;border:1.5px solid #111;display:grid;place-items:center;font-style:normal;font-size:10px;font-weight:900}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.post .ic{display:flex;gap:14px;margin:14px 0 6px}
+.post .ic svg{width:24px;height:24px;fill:none;stroke:#111;stroke-width:2}
+.post .ic svg:last-child{margin-left:auto}
+.post small{display:block;font-size:13px;line-height:1.35}
+.maroon{background:var(--maroon);padding:clamp(60px,6vw,100px) clamp(20px,17vw,320px) 50px;text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,8vw,200px)}
+.pair img{width:100%;aspect-ratio:3/4.5;object-fit:cover}
+.maroon p{margin-top:56px;font-weight:600;letter-spacing:-.04em;font-size:20px}
+
+.res{padding:clamp(60px,7vw,120px) clamp(20px,7vw,140px);display:grid;grid-template-columns:1fr auto;gap:clamp(30px,6vw,120px)}
+.res .id{display:flex;align-items:center;gap:clamp(20px,3vw,50px);grid-column:1/-1;margin-bottom:30px}
+.res .id .c{width:clamp(120px,13vw,240px);aspect-ratio:1;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-weight:900;font-size:clamp(40px,4.4vw,80px);letter-spacing:-.08em;flex:none}
+.res .id .c span{color:var(--teal)}
+.res .id h2{font-size:clamp(34px,4vw,72px)}
+.res .id h2 small{display:block;font-size:.6em}.res .id h2 em{display:block;font-size:.4em;font-weight:400;font-style:normal;color:#ccc;margin-top:6px}
+.res .txt p{font-size:clamp(24px,3.2vw,58px);letter-spacing:-.055em;line-height:1.05;font-weight:400;margin-bottom:.7em}
+.res .txt b{font-weight:800}
+.circ{display:flex;flex-direction:column;gap:34px;justify-content:center}
+.circ div{width:clamp(110px,7.6vw,140px);aspect-ratio:1;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 4px var(--ink),0 0 0 6px #fff;display:grid;place-content:center;text-align:center;font-weight:800;font-size:clamp(20px,1.6vw,28px);letter-spacing:-.05em;line-height:.9}
+.circ small{font-size:.65em;font-weight:700}
+.btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}
+.btns a{border:2px solid #fff;border-radius:999px;padding:14px 26px;font-weight:700;font-size:18px;letter-spacing:-.03em;transition:.25s}
+.btns a:hover{background:#fff;color:#111}
+
+.hep{background:var(--teal-d);display:grid;grid-template-columns:1fr 1.15fr;align-items:center;min-height:100vh;overflow:hidden;padding-left:clamp(20px,6.5vw,124px)}
+.hep h2{font-size:clamp(48px,4.6vw,84px)}
+.hep .lead{font-size:clamp(20px,2vw,36px);letter-spacing:-.05em;line-height:1.05;margin-top:24px;max-width:16em}
+.hep ul{list-style:none;margin-top:40px;display:grid;gap:22px;max-width:30em}
+.hep li{border-top:1px solid #ffffff40;padding-top:16px;font-size:clamp(15px,1.15vw,19px);line-height:1.4;color:#d8e6e5}
+.hep li b{display:block;color:#fff;font-size:1.25em;letter-spacing:-.03em;margin-bottom:4px}
+.phones{position:relative;height:100%;min-height:760px}
+.mob{position:absolute;width:clamp(260px,22vw,400px);aspect-ratio:9/18.5;border-radius:48px;border:9px solid #062627;background:#0f2324;overflow:hidden;box-shadow:-30px 30px 60px #0006;color:#fff;padding:30px 20px;font-size:14px}
+.mob.a{left:4%;top:12%;transform:rotate(-3deg)}
+.mob.b{left:48%;top:5%;transform:rotate(4deg);background:#0e5e5c}
+.mob .nm{text-align:center;font-weight:700;font-size:17px;margin-bottom:18px}
+.mob .pr{display:flex;gap:14px;align-items:center}
+.mob .av{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center;font-weight:900;font-size:11px;flex:none}
+.mob .st{display:flex;gap:12px;font-size:12px}.mob .st b{display:block;font-size:17px}
+.mob .bio{margin:14px 0;line-height:1.45;font-size:13px}
+.mob .dash{background:#ffffff1a;border-radius:10px;padding:10px 12px;font-size:12px}
+.mob .dash b{display:block;font-size:14px}
+.mob .g{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:16px -20px 0}
+.mob .g img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.mob .chat{display:grid;gap:10px;margin-top:10px}
+.mob .chat p{background:#fff;color:#111;border-radius:14px 14px 14px 4px;padding:10px 12px;max-width:85%;font-size:13px;line-height:1.35}
+.mob .chat p.me{background:#c8f3c0;justify-self:end;border-radius:14px 14px 4px 14px}
+.mob .badge{margin-top:18px;background:#ffffff1a;border-radius:12px;padding:14px;text-align:center}
+.mob .badge b{display:block;font-size:26px;letter-spacing:-.05em}
+
+.wall{display:grid;grid-template-columns:repeat(11,1fr);grid-auto-flow:dense}
+.wall>div{cursor:zoom-in;overflow:hidden}
+.wall img{width:100%;height:100%;object-fit:cover;aspect-ratio:2/3;transition:transform .5s}
+.wall>div:hover img{transform:scale(1.06)}
+.wall .lg2{grid-column:span 4;grid-row:span 2}
+.wall .md{grid-column:span 3;grid-row:span 2}
+.wall .lg2 img,.wall .md img{aspect-ratio:auto}
+
+.chead{background:var(--teal);display:flex;flex-direction:column;align-items:center;padding:50px 0}
+.pill{background:#fff;color:var(--teal);border-radius:999px;padding:8px 28px;font-size:clamp(28px,2.6vw,44px);font-weight:800;letter-spacing:-.05em}
+.pill .it{font-weight:400}
+.pill2{margin:8px 0 0 160px;border:2px solid #fff;border-radius:999px;padding:2px 10px;font-weight:800;font-style:italic;font-size:15px}
+.contact{display:grid;grid-template-columns:1fr 1fr;min-height:80vh}
+.contact .l{display:flex;flex-direction:column;justify-content:center;padding:60px clamp(20px,8vw,150px)}
+.contact h2{font-size:clamp(46px,4.4vw,80px)}
+.contact h3{font-size:clamp(30px,2.6vw,46px);margin:50px 0 24px}
+.contact .l a,.contact .l span{display:block;font-size:clamp(18px,1.6vw,28px);letter-spacing:-.03em;line-height:1.4}
+.contact .l a:hover{text-decoration:underline}
+.contact img{width:100%;height:100%;object-fit:cover}
+
+.lb{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:50;padding:40px;cursor:zoom-out}
+.lb.open{display:grid}.lb img{max-height:90vh;width:auto}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .stage{min-height:600px}.ph1{left:4%;width:42%}.ph2{left:52%;width:44%;top:2%}.ph3{display:none}
+  .role{left:6%;top:auto;bottom:30%}.ct{left:6%;top:auto;bottom:38%;font-size:14px}
+  .top span{display:none}
+  .lg,.brief,.show,.duo,.band,.res,.hep,.contact,.pair{grid-template-columns:1fr}
+  .col.l p:nth-child(2),.col.r p:nth-child(2){margin:0}
+  .lg img{min-height:420px}
+  .row{grid-template-columns:60px 1fr}.row p{grid-column:2}
+  .toc-h{grid-template-columns:60px 1fr}
+  .posts{grid-template-columns:1fr}.post.mid{transform:none}
+  .cut{justify-self:center;transform:rotate(-4deg);margin:0 20px 50px}
+  .band h2{padding:50px 20px}
+  .circ{flex-direction:row;flex-wrap:wrap}
+  .hep{padding:60px 20px 0}.phones{min-height:620px}.mob.a{left:0}.mob.b{left:28%}
+  .wall{grid-template-columns:repeat(4,1fr)}.wall .lg2,.wall .md{grid-column:span 4}
+  .contact img{min-height:420px}
+  .row>*,.show>*,.brief>*{min-width:0}.row h3{overflow-wrap:anywhere}
+  .show>div:first-child{flex-wrap:wrap}.phone{max-width:100%}
+  .phones{overflow:hidden}
+}
+.res .id .c{white-space:nowrap;display:flex;align-items:center;justify-content:center}
+@media (max-width:900px){
+  .full .cap{left:6%}.full .tag{right:6%}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM3 6l9 7 9-7" fill="none" stroke="#121212" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+  <symbol id="bub" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.5-6.6A8 8 0 0 1 20 12l1 7-5-2"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M3 4l18 0-9 17-2-8zM10 13l11-9"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+</svg>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="top">
+    <a class="li" href="https://www.linkedin.com/in/harshil-sharma-104649240" target="_blank" rel="noopener">Linked<i>in</i>&nbsp;&nbsp;Harshil Sharma</a>
+    <span>2026</span>
+    <a href="#toc">Let's see my work!</a>
+  </div>
+  <div class="stage">
+    <img class="ph ph1" src="assets/photos/GL2-09.jpg" alt="Aume Home interior shot">
+    <img class="ph ph2" src="assets/photos/IMG_3054.jpg" alt="On-site content shoot">
+    <img class="ph ph3" src="assets/photos/GL2-14.jpg" alt="Finished living room">
+    <div class="ct">
+      <a href="mailto:Harshilsharma43@gmail.com"><svg><use href="#mail"/></svg>harshilsharma43@gmail.com</a>
+      <a href="tel:+919650141806"><svg><use href="#phone"/></svg>+91 96501 41806</a>
+    </div>
+    <div class="role">// GROWTH CREATOR</div>
+    <h1 class="big t">Creative<br>Portfolio</h1>
+  </div>
+  <div class="mq"><div class="tr">
+    <span>content strategy</span>•<span>reels &amp; video</span>•<span>copy &amp; scripts</span>•<span>meta ads</span>•<span>whatsapp automation</span>•<span>on-site shoots</span>•<span>brand narratives</span>•
+    <span>content strategy</span>•<span>reels &amp; video</span>•<span>copy &amp; scripts</span>•<span>meta ads</span>•<span>whatsapp automation</span>•<span>on-site shoots</span>•<span>brand narratives</span>•
+  </div></div>
+</section>
+
+<!-- WHAT I LOVE -->
+<section class="love">
+  <h2 class="t">What I love doing?</h2>
+  <div class="lg">
+    <div class="col l t">
+      <p>Turning ideas into content people stop, save and share.</p>
+      <p>Short-form reels // shooting and editing.</p>
+      <p>Writing scripts in English and Hindi.</p>
+    </div>
+    <img src="assets/photos/IMG_3208.jpg" alt="On-site work">
+    <div class="col r t">
+      <p>Social media strategy // plan to post.</p>
+      <p>Turning attention into leads with ads and automation.</p>
+      <div>Platforms
+        <div class="plat"><span>Instagram</span><span>Meta Ads</span><span>WhatsApp</span><span>YouTube</span><span>LinkedIn</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="foot">PORTFOLIO <span>2026</span></p>
+</section>
+
+<!-- TOC -->
+<section id="toc">
+  <div class="toc-h t"><span>//</span><span>table of contents</span></div>
+  <a class="row" href="#aume"><span class="n t">1.</span><h3 class="t">aume home.</h3><p>Ran every account for a luxury construction &amp; interiors brand: <b>30–40 posts a month, strategy to shoot to edit.</b></p></a>
+  <a class="row" href="#shoots"><span class="n t">2.</span><h3 class="t">photo and video.</h3><p><b>On-site shoots, walkthroughs and reels</b> of real projects, cut for the first three seconds.</p></a>
+  <a class="row" href="#results"><span class="n t">3.</span><h3 class="t">the results.</h3><p>Reels became the growth engine: <b>+65% engagement</b> and a single reel at <b>52K views.</b></p></a>
+  <a class="row" href="#heptley"><span class="n t">4.</span><h3 class="t">Heptley Webworks.</h3><p>Growth creator for local businesses: <b>video series, Meta ads, WhatsApp &amp; AI agents</b> and a 90-day GTM plan.</p></a>
+</section>
+
+<div class="mq"><div class="tr">
+  <span>01.</span><span>aume home.</span><b>01.</b><b>aume home.</b><span>01.</span><span>aume home.</span><b>01.</b><b>aume home.</b>
+  <span>01.</span><span>aume home.</span><b>01.</b><b>aume home.</b><span>01.</span><span>aume home.</span><b>01.</b><b>aume home.</b>
+</div></div>
+
+<!-- AUME -->
+<section class="case" id="aume">
+  <div class="logo"><div class="mk">A</div><b>AUME HOME</b><small>THE KEY TO YOUR SPACE</small></div>
+  <div class="brief reveal">
+    <h2 class="t">Luxury homes and interiors brand</h2>
+    <div>
+      <p><b>Goal:</b> a premium, consistent presence that reaches beyond existing followers and turns attention into leads.</p>
+      <p><b>Strategy:</b> educational series to show expertise, on-site walkthroughs to build trust and aspirational interiors for the brand, all in one warm visual line.</p>
+      <p><b>Result:</b> +65% engagement, a 52K-view reel and most views from people who didn't follow yet.</p>
+    </div>
+  </div>
+  <div class="show reveal">
+    <div style="display:flex;align-items:flex-end;gap:16px">
+      <div class="phone"><div class="hd"><span>‹ aume.home</span><span>Follow</span></div>
+        <div class="grid3">
+          <img src="assets/photos/GL2-04.jpg" alt=""><img src="assets/photos/GL2-05.jpg" alt=""><img src="assets/photos/GL2-06.jpg" alt="">
+          <img src="assets/photos/GL2-07.jpg" alt=""><img src="assets/photos/GL2-10.jpg" alt=""><img src="assets/photos/GL2-11.jpg" alt="">
+          <img src="assets/photos/GL2-12.jpg" alt=""><img src="assets/photos/GL2-13.jpg" alt=""><img src="assets/photos/GL2-15.jpg" alt="">
+        </div>
+      </div>
+      <p class="lab t">Instagram<br>feed</p>
+    </div>
+    <div class="stories">
+      <p class="lab t">story &amp;<br>carousel designs</p>
+      <div><div class="crop" style="--i:0"><img data-zoom src="assets/designs/Portfolio-Presentation-2-5.png" alt="Carousel design"></div></div>
+      <div><div class="crop" style="--i:1"><img data-zoom src="assets/designs/Portfolio-Presentation-3-4.png" alt="Carousel design"></div></div>
+      <div><div class="crop" style="--i:2"><img data-zoom src="assets/designs/Portfolio-Presentation-4-3.png" alt="Carousel design"></div></div>
+      <div><div class="crop" style="--i:0"><img data-zoom src="assets/designs/Portfolio-Presentation-5-1.png" alt="Carousel design"></div></div>
+      <div><div class="crop" style="--i:1"><img data-zoom src="assets/designs/Portfolio-Presentation-6-2.png" alt="Carousel design"></div></div>
+      <div><div class="crop" style="--i:3"><img data-zoom src="assets/designs/Portfolio-Presentation-6.png" alt="Carousel design"></div></div>
+    </div>
+  </div>
+  <div class="mq dk"><div class="tr">
+    <span>02.</span><span>photo and video.</span><b>02.</b><b>photo and video.</b><span>02.</span><span>photo and video.</span><b>02.</b><b>photo and video.</b>
+    <span>02.</span><span>photo and video.</span><b>02.</b><b>photo and video.</b><span>02.</span><span>photo and video.</span><b>02.</b><b>photo and video.</b>
+  </div></div>
+</section>
+
+<!-- SHOOTS -->
+<section id="shoots">
+  <div class="dark"><h4>On-site content</h4><p><em>Photography, video and walkthroughs</em> of finished homes across <em>Delhi NCR.</em> Real projects built more trust than stock visuals, so I led the <b>shoots, editing and copywriting</b> myself.</p></div>
+  <div class="full"><img src="assets/photos/GL2-18.jpg" alt="Finished home interior"><div class="cap"><b class="t">Aume Home</b><span>The Key to Your Space</span></div></div>
+  <div class="full"><img src="assets/photos/Image_3.jpg" alt="Bedroom interior"><p class="tag t">Your <span class="it">dream</span> home,<br>built right.</p><div class="sig"><b class="t">Aume Home</b><span>Luxury Construction</span></div></div>
+  <div class="duo">
+    <div class="poster"><img src="assets/photos/Image_1.jpg" alt="Interior poster"><small>NEW DELHI, INDIA</small><h5 class="t"><span class="it">this</span> and<br>coming home<br>to it every day</h5><span class="nm">Aume Home</span></div>
+    <img src="assets/photos/Image_5.jpg" alt="Living space">
+  </div>
+  <div class="full"><img src="assets/photos/Image_6.jpg" alt="Interior detail"><p class="tag t" style="left:6%;right:auto;top:auto;bottom:28%;font-size:clamp(28px,3.4vw,58px)"><span style="font-weight:300;font-size:.55em;letter-spacing:-.04em">Details that do the talking</span><br>Before &amp; after!</p><div class="sig" style="left:auto;right:4%;transform:none"><b class="t">Aume Home</b><span>Interiors</span></div></div>
+  <div class="reels"><p>// short-form video final result:</p><div class="rg" data-reels="2,4,6,1,3,5,7,8"></div></div>
+</section>
+
+<!-- COLOUR BANDS -->
+<section>
+  <div class="band olive">
+    <h2 class="t">Aume Home<span class="it">plan, shoot, repeat.</span></h2>
+    <div class="cut"><img src="assets/photos/IMG_3056.jpg" alt="Behind the scenes"></div>
+  </div>
+  <div class="mustard">
+    <div class="posts">
+      <div class="post"><div class="u"><i>A</i>aume.home</div><img src="assets/photos/Image_2.jpg" alt=""><div class="ic"><svg><use href="#heart"/></svg><svg><use href="#bub"/></svg><svg><use href="#send"/></svg><svg><use href="#save"/></svg></div><small>♥ 85 likes</small><small><b>aume.home</b> calm textures, warm light. this is home.</small></div>
+      <div class="post mid"><div class="u"><i>A</i>aume.home</div><img src="assets/photos/Image_4.jpg" alt=""><div class="ic"><svg><use href="#heart"/></svg><svg><use href="#bub"/></svg><svg><use href="#send"/></svg><svg><use href="#save"/></svg></div><small>♥ 482 interactions</small><small><b>aume.home</b> // site to finish. swipe for the walkthrough.</small></div>
+      <div class="post"><div class="u"><i>A</i>aume.home</div><img src="assets/photos/Image_7.jpg" alt=""><div class="ic"><svg><use href="#heart"/></svg><svg><use href="#bub"/></svg><svg><use href="#send"/></svg><svg><use href="#save"/></svg></div><small>♥ 74 likes</small><small><b>aume.home</b> the key to your space.</small></div>
+    </div>
+  </div>
+  <div class="maroon">
+    <div class="pair"><img src="assets/photos/IMG_2958.jpg" alt="Shoot frame"><img src="assets/photos/GL2-14.jpg" alt="Interior frame"></div>
+    <p>@aume.home</p>
+  </div>
+</section>
+
+<div class="mq"><div class="tr">
+  <span>03.</span><span>the results.</span><b>03.</b><b>the results.</b><span>03.</span><span>the results.</span><b>03.</b><b>the results.</b>
+  <span>03.</span><span>the results.</span><b>03.</b><b>the results.</b><span>03.</span><span>the results.</span><b>03.</b><b>the results.</b>
+</div></div>
+
+<!-- RESULTS -->
+<section class="res" id="results">
+  <div class="id"><div class="c"><span>a</span>u<span>m</span>e</div><h2 class="t">Aume Home<small>Senior Social Media Executive</small><em>Strategy - Shoot - Edit - Grow</em></h2></div>
+  <div class="txt reveal">
+    <p><b>I ran every Aume account</b> from 2023 to 2026, as the brand needed to <b>stand out in a crowded luxury market.</b></p>
+    <p>What started as posting <b>became a system: series, templates, walkthroughs</b> and one warm visual line.</p>
+    <p>With <b>30–40 posts a month,</b> reels became the growth engine, and <b>57.5% of views came from non-followers.</b></p>
+    <p>One reel hit <b>52,344 views,</b> and 30-day views grew <b>+1,062%.</b></p>
+    <div class="btns"><a href="dashboard.html">View full dashboard ↗</a><a href="cv.html">View CV ↗</a></div>
+  </div>
+  <div class="circ">
+    <div>+65%<small>engage</small></div>
+    <div>52K<small>top reel</small></div>
+    <div>40<small>posts/mo</small></div>
+    <div>57%<small>new reach</small></div>
+    <div>3<small>years</small></div>
+  </div>
+</section>
+
+<div class="mq dk"><div class="tr">
+  <span>04.</span><span>Heptley Webworks</span>•<b>Heptley Webworks</b>•<span>Heptley Webworks</span>•<b>Heptley Webworks</b>•<span>04.</span><span>Heptley Webworks</span>•<b>Heptley Webworks</b>•<span>Heptley Webworks</span>•<b>Heptley Webworks</b>•
+</div></div>
+
+<!-- HEPTLEY -->
+<section class="hep" id="heptley">
+  <div>
+    <h2 class="t">Growth &amp; Leads</h2>
+    <p class="lead t">Growth creator at Heptley Webworks, taking local businesses online with video, ads and automation.</p>
+    <ul>
+      <li><b>“Meri Dukaan, Ab Online”</b>Wrote and produced a video series for local shop owners, plus festive campaign videos.</li>
+      <li><b>WhatsApp &amp; AI agents</b>Set up DoubleTick templates, an AI sales agent and keyword-triggered lead flows; tuned an AI voice-calling agent.</li>
+      <li><b>Ads &amp; go-to-market</b>Ran Meta ad tests for a multi-city lead campaign and wrote the pitch, ads-pilot playbook and a 90-day GTM plan.</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <div class="mob a">
+      <div class="nm">heptley.webworks ⌄</div>
+      <div class="pr"><div class="av">HEPTLEY</div><div class="st"><span><b>2026</b>since</span><span><b>90</b>day plan</span><span><b>Multi</b>city</span></div></div>
+      <p class="bio">🌐 Web design &amp; digital growth for local businesses.<br>📹 Meri Dukaan, Ab Online<br>💬 Chat with us on WhatsApp</p>
+      <div class="dash"><b>Professional dashboard</b>Lead campaign · ads pilot live</div>
+      <div class="g"><img src="assets/photos/GL2-10.jpg" alt=""><img src="assets/photos/GL2-12.jpg" alt=""><img src="assets/photos/GL2-15.jpg" alt=""><img src="assets/photos/GL2-05.jpg" alt=""><img src="assets/photos/GL2-07.jpg" alt=""><img src="assets/photos/GL2-13.jpg" alt=""></div>
+    </div>
+    <div class="mob b">
+      <div class="nm">WhatsApp · AI agent</div>
+      <div class="chat">
+        <p class="me">Hi, I want a website for my shop</p>
+        <p>Namaste! 👋 Great choice. What kind of shop do you run?</p>
+        <p class="me">Kirana store, Ghaziabad</p>
+        <p>Perfect. Here's how we take your dukaan online ↓</p>
+      </div>
+      <div class="badge"><b>Lead captured</b>keyword flow → sales call</div>
+    </div>
+  </div>
+</section>
+
+<!-- WALL -->
+<section class="wall">
+  <div class="lg2"><img data-zoom src="assets/photos/GL2-18.jpg" alt=""></div>
+  <div class="md"><img data-zoom src="assets/photos/Image_5.jpg" alt=""></div>
+  <div class="lg2"><img data-zoom src="assets/photos/GL2-09.jpg" alt=""></div>
+  <div><img data-zoom src="assets/photos/GL2-04.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-05.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-06.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-07.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-10.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-11.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-12.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-13.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-14.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-15.jpg" alt=""></div><div><img data-zoom src="assets/photos/Image_1.jpg" alt=""></div>
+  <div><img data-zoom src="assets/photos/Image_2.jpg" alt=""></div><div><img data-zoom src="assets/photos/Image_3.jpg" alt=""></div><div><img data-zoom src="assets/photos/Image_4.jpg" alt=""></div><div><img data-zoom src="assets/photos/Image_6.jpg" alt=""></div><div><img data-zoom src="assets/photos/Image_7.jpg" alt=""></div><div><img data-zoom src="assets/photos/IMG_2958.jpg" alt=""></div><div><img data-zoom src="assets/photos/IMG_3054.jpg" alt=""></div><div><img data-zoom src="assets/photos/IMG_3056.jpg" alt=""></div><div><img data-zoom src="assets/photos/IMG_3208.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-09.jpg" alt=""></div><div><img data-zoom src="assets/photos/GL2-18.jpg" alt=""></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="chead"><div class="pill">harshil<span class="it">sharma</span></div><span class="pill2">PORTFOLIO.</span></div>
+  <div class="contact">
+    <div class="l">
+      <h2 class="t">Open to Work!</h2>
+      <h3 class="t">contact me:</h3>
+      <a href="mailto:Harshilsharma43@gmail.com">harshilsharma43@gmail.com</a>
+      <a href="tel:+919650141806">+91 96501 41806</a>
+      <a href="https://www.linkedin.com/in/harshil-sharma-104649240" target="_blank" rel="noopener">linkedin.com/in/harshil-sharma</a>
+      <span>Harshil Sharma · Ghaziabad, India</span>
+    </div>
+    <img src="assets/photos/IMG_3208.jpg" alt="On site">
+  </div>
+</section>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+(function(){
+  document.querySelectorAll("[data-reels]").forEach(b=>{
+    b.innerHTML=b.dataset.reels.split(",").map(i=>`<div class="reel"><video src="videos/EDIT-${i}.mp4" preload="metadata" playsinline loop></video><i></i></div>`).join("");
+  });
+  const vids=[...document.querySelectorAll(".reel video")];
+  vids.forEach(v=>v.addEventListener("click",()=>{
+    vids.forEach(o=>{if(o!==v){o.pause();o.parentNode.classList.remove("on")}});
+    if(v.paused){v.play();v.parentNode.classList.add("on")}else{v.pause();v.parentNode.classList.remove("on")}
+  }));
+  const lb=document.getElementById("lb"),li=lb.querySelector("img");
+  document.querySelectorAll("[data-zoom]").forEach(i=>i.parentNode.addEventListener("click",()=>{li.src=i.src;lb.classList.add("open")}));
+  lb.addEventListener("click",()=>lb.classList.remove("open"));
+  addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("open")});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>

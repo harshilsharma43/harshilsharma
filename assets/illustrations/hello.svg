@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <!-- flowing ribbons -->
+  <path d="M-20 520 C80 470 120 560 220 500 S380 420 420 480 S560 560 680 470 L680 660 L-20 660Z" fill="#4aa3d8"/>
+  <path d="M-20 570 C90 520 150 610 250 550 S400 480 450 540 S580 610 680 530 L680 660 L-20 660Z" fill="#f6a3b5"/>
+  <path d="M-20 615 C100 575 170 650 280 600 S430 540 480 590 S600 650 680 590 L680 660 L-20 660Z" fill="#ef3232"/>
+  <!-- wall panel -->
+  <rect x="300" y="40" width="300" height="420" fill="#ef3232"/>
+  <rect x="330" y="80" width="90" height="110" fill="#fdf8ee"/>
+  <rect x="342" y="94" width="30" height="30" fill="#f6b21b"/><rect x="378" y="94" width="30" height="30" fill="#4aa3d8"/>
+  <rect x="342" y="130" width="30" height="30" fill="#4aa3d8"/><rect x="378" y="130" width="30" height="30" fill="#f6a3b5"/>
+  <rect x="440" y="250" width="120" height="80" fill="#f6b21b"/>
+  <text x="500" y="300" font-family="Arial Black,Arial" font-weight="900" font-size="30" fill="#111" stroke="none" text-anchor="middle">#1</text>
+  <!-- thought cloud -->
+  <path d="M120 170 C90 120 150 80 190 100 C210 50 300 50 320 95 C370 70 430 110 410 160 C450 190 420 250 370 240 C350 285 270 285 250 250 C200 275 140 250 150 210 C110 210 100 185 120 170Z" fill="#fdf8ee"/>
+  <!-- camera in cloud -->
+  <rect x="170" y="140" width="80" height="56" rx="8" fill="#4aa3d8"/><rect x="190" y="128" width="26" height="14" fill="#4aa3d8"/>
+  <circle cx="210" cy="168" r="18" fill="#fdf8ee"/><circle cx="210" cy="168" r="9" fill="#111"/>
+  <!-- chart in cloud -->
+  <rect x="280" y="130" width="90" height="70" fill="#fdf8ee"/>
+  <path d="M290 186 L310 170 L330 178 L360 142" stroke="#ef3232" stroke-width="6"/>
+  <path d="M352 140 L362 140 L362 150" stroke="#ef3232" stroke-width="5"/>
+  <circle cx="160" cy="232" r="6" fill="#ef3232"/><circle cx="180" cy="242" r="6" fill="#ef3232"/><circle cx="380" cy="214" r="6" fill="#ef3232"/>
+  <!-- ring light + tripod -->
+  <circle cx="470" cy="210" r="0" />
+  <line x1="150" y1="560" x2="190" y2="380"/><line x1="230" y1="560" x2="190" y2="380"/><line x1="190" y1="560" x2="190" y2="380"/>
+  <circle cx="190" cy="330" r="64" fill="#fdf8ee" stroke-width="5"/>
+  <circle cx="190" cy="330" r="46" fill="#ef3232"/>
+  <!-- phone on ring -->
+  <rect x="160" y="280" width="60" height="104" rx="10" fill="#111"/>
+  <rect x="166" y="290" width="48" height="84" rx="5" fill="#f6a3b5" stroke="none"/>
+  <path d="M182 318 L202 332 L182 346Z" fill="#fdf8ee"/>
+  <!-- desk -->
+  <path d="M260 470 L640 470 L640 520 L240 520Z" fill="#f6b21b"/>
+  <!-- laptop -->
+  <path d="M360 360 L560 360 L580 470 L380 470Z" fill="#4aa3d8"/>
+  <path d="M378 376 L548 376 L562 452 L392 452Z" fill="#fdf8ee"/>
+  <rect x="400" y="420" width="16" height="24" fill="#ef3232" stroke="none"/><rect x="424" y="406" width="16" height="38" fill="#4aa3d8" stroke="none"/><rect x="448" y="394" width="16" height="50" fill="#f6b21b" stroke="none"/><rect x="472" y="384" width="16" height="60" fill="#ef3232" stroke="none"/>
+  <text x="530" y="404" font-family="Arial Black,Arial" font-size="18" fill="#111" stroke="none" text-anchor="middle">+65%</text>
+  <path d="M340 470 L600 470 L610 486 L330 486Z" fill="#111"/>
+  <!-- coffee cup -->
+  <path d="M276 410 L316 410 L310 470 L282 470Z" fill="#fdf8ee"/><rect x="279" y="430" width="34" height="16" fill="#ef3232" stroke="none"/>
+  <line x1="300" y1="410" x2="312" y2="372" stroke-width="5"/>
+  <!-- floating reaction bubbles -->
+  <g transform="translate(470 120)"><rect x="0" y="0" width="96" height="44" rx="22" fill="#fdf8ee"/><path d="M24 30 C10 20 14 8 24 14 C34 8 38 20 24 30Z" fill="#ef3232"/><text x="62" y="29" font-family="Arial" font-weight="700" font-size="16" fill="#111" stroke="none" text-anchor="middle">52K</text></g>
+  <g transform="translate(60 380)"><rect x="0" y="0" width="80" height="40" rx="20" fill="#f6b21b"/><path d="M18 14 h22 a6 6 0 0 1 6 6 v4 a6 6 0 0 1 -6 6 h-12 l-8 6 v-6 h-2 a6 6 0 0 1 -6 -6 v-4 a6 6 0 0 1 6 -6Z" fill="#fdf8ee" stroke-width="3"/><text x="62" y="26" font-family="Arial" font-weight="700" font-size="14" fill="#111" stroke="none" text-anchor="middle">482</text></g>
+  <!-- sparkles -->
+  <path d="M90 90 Q96 104 110 110 Q96 116 90 130 Q84 116 70 110 Q84 104 90 90Z" fill="#111" stroke="none"/>
+  <path d="M600 520 Q604 530 614 534 Q604 538 600 548 Q596 538 586 534 Q596 530 600 520Z" fill="#111" stroke="none"/>
+</svg>

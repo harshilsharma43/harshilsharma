@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram Dashboard – Harshil Sharma</title>
+<meta name="description" content="Instagram performance for Aume Home content: a 52K-view reel and 30-day account growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2ea;--card:#fff;--fg:#141414;--dim:rgba(20,20,20,.62);--faint:rgba(20,20,20,.42);--line:rgba(20,20,20,.1);
+  --cobalt:#2b44ff;--pink:#ff4fa3;--tang:#ff6a2b;--lime:#c8f560;--lilac:#c9b8ff;--mint:#a8ecd2;--butter:#ffe27a;
+  --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;--serif:"Playfair Display",Georgia,serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:light}}
+:root[data-theme="dark"]{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+em{font-family:var(--serif);font-style:italic;font-weight:400}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 16px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:36px}
+.top a,.top button{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 13px/1 var(--sans);text-decoration:none;color:var(--fg);cursor:pointer}
+.top button{background:var(--fg);color:#fff;border-color:var(--fg)}
+header h1{margin:0;font:700 clamp(40px,6.5vw,88px)/.92 var(--sans);letter-spacing:-.05em}
+header h1 em{color:var(--cobalt)}
+header p{margin:16px 0 0;max-width:60ch;color:var(--dim);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{padding:7px 12px;border-radius:999px;background:#fff;font:500 12px/1 var(--sans)}
+h2{margin:56px 0 16px;display:flex;align-items:baseline;gap:12px;font:600 clamp(24px,2.6vw,34px)/1 var(--sans);letter-spacing:-.03em}
+h2 small{font:500 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1.2fr 1fr}.g2e{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border-radius:24px;padding:24px;box-shadow:0 18px 36px -26px rgba(20,20,20,.3);min-width:0}
+.card h3{margin:0 0 16px;font:500 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.kpi b{display:block;font:600 clamp(32px,3.6vw,48px)/1 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.kpi span{display:block;margin-top:8px;color:var(--dim);font-size:13px}
+.kpi .up{display:inline-block;margin-top:10px;padding:5px 9px;border-radius:999px;background:rgba(20,20,20,.08);font:600 12px/1 var(--sans)}
+.c-cobalt{background:var(--cobalt);color:#fff}.c-cobalt span,.c-cobalt h3{color:rgba(255,255,255,.72)}.c-cobalt .up{background:rgba(255,255,255,.18)}
+.c-lime{background:var(--lime)}.c-lilac{background:var(--lilac)}.c-mint{background:var(--mint)}.c-butter{background:var(--butter)}.c-pink{background:#ffc2de}
+.donut{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center}
+.donut svg{width:100%;max-width:200px}
+.legend{display:grid;gap:10px}
+.lg{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.lg b{font-variant-numeric:tabular-nums}
+.chart{width:100%;height:auto;display:block}
+.chart text{font:500 11px var(--sans);fill:var(--faint)}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:90px 1fr 64px;gap:12px;align-items:center;font-size:14px}
+.bar .t{height:12px;border-radius:12px;background:rgba(20,20,20,.07);overflow:hidden;display:flex}
+.bar .t i{display:block;height:100%}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.compare div{padding:14px;border-radius:16px;background:rgba(20,20,20,.05)}
+.compare b{display:block;font:600 26px/1 var(--sans);letter-spacing:-.03em}
+.compare span{font-size:12px;color:var(--dim)}
+.note{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--butter);font-size:13px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.takeaways .card p{margin:0;font:500 18px/1.3 var(--sans);letter-spacing:-.02em}
+.takeaways .card small{display:block;font:600 12px/1 var(--sans);color:var(--cobalt);margin-bottom:12px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--faint);font-size:13px}
+@media (max-width:900px){.g4{grid-template-columns:1fr 1fr}.g3,.g2,.g2e,.takeaways{grid-template-columns:1fr}.donut{grid-template-columns:1fr}.donut svg{margin:0 auto}}
+@media print{
+  body{background:#fff}.top{display:none}.wrap{padding:0}.card{box-shadow:none;border:1px solid var(--line);break-inside:avoid}
+  h2{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:14mm}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="index.html">← Back to portfolio</a><button onclick="print()">Save as PDF</button></div>
+
+  <header>
+    <h1>Instagram <em>performance</em> dashboard</h1>
+    <p>Results from Aume Home's Instagram: one reel's full breakdown, plus account-level growth over a 30-day window. Figures are taken from Instagram Insights.</p>
+    <div class="tags"><span>Aume Home</span><span>Instagram Insights</span><span>Reels-led growth</span></div>
+  </header>
+
+  <!-- REEL -->
+  <h2>Top reel <small>12 Dec – 2 Jan</small></h2>
+  <div class="grid g4">
+    <div class="card kpi c-cobalt"><h3>Views</h3><b>52,344</b><span>total plays</span></div>
+    <div class="card kpi"><h3>Watch time</h3><b>1d 23h</b><span>35m 53s in total</span></div>
+    <div class="card kpi"><h3>Interactions</h3><b>482</b><span>likes, saves, shares, comments</span></div>
+    <div class="card kpi"><h3>Profile activity</h3><b>6</b><span>visits & follows from the reel</span></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Who watched</h3>
+      <div class="donut">
+        <svg viewBox="0 0 120 120" role="img" aria-label="57.5% non-followers, 42.5% followers">
+          <circle cx="60" cy="60" r="48" fill="none" stroke="#ffc2de" stroke-width="16"/>
+          <circle cx="60" cy="60" r="48" fill="none" stroke="var(--cobalt)" stroke-width="16" stroke-dasharray="173.4 301.6" transform="rotate(-90 60 60)" stroke-linecap="butt"/>
+          <text x="60" y="56" text-anchor="middle" style="font:500 8px var(--sans);fill:var(--dim)">views</text>
+          <text x="60" y="71" text-anchor="middle" style="font:700 15px var(--sans);fill:var(--fg)">52,344</text>
+        </svg>
+        <div class="legend">
+          <div class="lg"><span><i style="background:var(--cobalt)"></i>Non-followers</span><b>57.5%</b></div>
+          <div class="lg"><span><i style="background:#ffc2de"></i>Followers</span><b>42.5%</b></div>
+          <div class="note">Most views came from people who didn't follow the account yet: reach beyond the existing audience.</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Retention</h3>
+      <svg class="chart" viewBox="0 0 400 200" role="img" aria-label="Retention falls from 100% to about 5% over 15 seconds">
+        <line x1="36" y1="20" x2="390" y2="20" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="95" x2="390" y2="95" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="170" x2="390" y2="170" stroke="rgba(20,20,20,.15)"/>
+        <text x="0" y="24">100%</text><text x="8" y="99">50%</text><text x="20" y="174">0</text><text x="36" y="190">0:00</text><text x="362" y="190">0:15</text>
+        <path d="M38 22 C48 40 56 60 66 75 S90 108 106 115 S150 130 180 135 S240 147 280 152 S350 160 388 162 L388 170 L38 170Z" fill="rgba(43,68,255,.1)"/>
+        <path d="M38 22 C48 40 56 60 66 75 S90 108 106 115 S150 130 180 135 S240 147 280 152 S350 160 388 162" fill="none" stroke="var(--cobalt)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div class="compare">
+        <div style="background:var(--lime)"><b>70.2%</b><span>this reel's skip rate</span></div>
+        <div><b>74.9%</b><span>typical skip rate</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g2e" style="margin-top:14px">
+    <div class="card">
+      <h3>Views over time</h3>
+      <svg class="chart" viewBox="0 0 400 190" role="img" aria-label="Views jumped to about 50 thousand within two days and held">
+        <line x1="36" y1="20" x2="390" y2="20" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="90" x2="390" y2="90" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="160" x2="390" y2="160" stroke="rgba(20,20,20,.15)"/>
+        <text x="4" y="24">100K</text><text x="10" y="94">50K</text><text x="24" y="164">0</text><text x="36" y="180">12 Dec</text><text x="190" y="180">22 Dec</text><text x="358" y="180">2 Jan</text>
+        <path d="M38 160 L46 100 C56 88 70 86 90 86 L388 84" fill="none" stroke="var(--cobalt)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M38 158 L388 158" stroke="var(--faint)" stroke-width="2" stroke-dasharray="6 6"/>
+      </svg>
+      <div class="legend" style="grid-template-columns:1fr 1fr;gap:0 16px">
+        <div class="lg"><span><i style="background:var(--cobalt)"></i>This reel</span><b>52.3K</b></div>
+        <div class="lg"><span><i style="background:var(--faint)"></i>Typical reel</span><b>far lower</b></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Top sources of views</h3>
+      <div class="bars">
+        <div class="bar"><span>Feed</span><span class="t"><i style="width:45%;background:var(--cobalt)"></i></span><b>45.0%</b></div>
+        <div class="bar"><span>Stories</span><span class="t"><i style="width:44.2%;background:var(--pink)"></i></span><b>44.2%</b></div>
+        <div class="bar"><span>Profile</span><span class="t"><i style="width:7.4%;background:var(--tang)"></i></span><b>7.4%</b></div>
+        <div class="bar"><span>Reels tab</span><span class="t"><i style="width:1%;background:var(--fg)"></i></span><b>1.0%</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACCOUNT -->
+  <h2>Account growth <small>Last 30 days · 29 Oct – 27 Nov</small></h2>
+  <div class="grid g3">
+    <div class="card kpi c-lime"><h3>Views</h3><b>27,380</b><span class="up">+1,062.1% vs previous period</span></div>
+    <div class="card kpi c-lilac"><h3>Viewers</h3><b>19,143</b><span class="up">+1,455.1% vs previous period</span></div>
+    <div class="card kpi c-mint"><h3>Follower views</h3><b>735</b><span class="up">+3,095.7% vs previous period</span></div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Daily views</h3>
+      <svg class="chart" viewBox="0 0 400 190" role="img" aria-label="Daily views peaked at about 9.2 thousand in mid November">
+        <line x1="36" y1="20" x2="390" y2="20" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="90" x2="390" y2="90" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="160" x2="390" y2="160" stroke="rgba(20,20,20,.15)"/>
+        <text x="4" y="24">9.2K</text><text x="4" y="94">4.6K</text><text x="24" y="164">0</text><text x="36" y="180">29 Oct</text><text x="190" y="180">13 Nov</text><text x="352" y="180">27 Nov</text>
+        <polyline fill="none" stroke="var(--tang)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="38,160 60,160 80,159 100,159 120,160 140,158 160,159 180,157 200,159 220,158 240,159 250,157 262,155 274,140 290,24 306,152 318,153 330,155 342,155 352,153 360,136 368,150 376,158 382,148 388,158"/>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>Views by content type</h3>
+      <div class="bars">
+        <div class="bar"><span>Reels</span><span class="t"><i style="width:99%;background:var(--tang)"></i></span><b>27.1K</b></div>
+        <div class="bar"><span>Stories</span><span class="t"><i style="width:1.2%;background:var(--pink)"></i></span><b>171</b></div>
+        <div class="bar"><span>Posts</span><span class="t"><i style="width:.8%;background:var(--cobalt)"></i></span><b>89</b></div>
+        <div class="bar"><span>Live</span><span class="t"></span><b>0</b></div>
+      </div>
+      <div class="note">Reels drove almost every view in this period.</div>
+    </div>
+  </div>
+
+  <h2>Insights overview <small>29 Oct – 27 Nov</small></h2>
+  <div class="grid g4">
+    <div class="card kpi c-butter"><h3>Views</h3><b>54,263</b><span>across all content</span></div>
+    <div class="card kpi"><h3>Viewers</h3><b>35,451</b><span>unique accounts</span></div>
+    <div class="card kpi"><h3>Interactions</h3><b>497</b><span>total engagements</span></div>
+    <div class="card kpi c-cobalt"><h3>Non-followers</h3><b>99.3%</b><span>of views (0.7% followers)</span></div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Views trend</h3>
+      <svg class="chart" viewBox="0 0 400 190" role="img" aria-label="Views rose sharply to about 25 thousand at the end of November">
+        <line x1="36" y1="20" x2="390" y2="20" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="90" x2="390" y2="90" stroke="rgba(20,20,20,.08)"/><line x1="36" y1="160" x2="390" y2="160" stroke="rgba(20,20,20,.15)"/>
+        <text x="0" y="24">25.3K</text><text x="0" y="94">12.6K</text><text x="24" y="164">0</text><text x="36" y="180">29 Oct</text><text x="190" y="180">13 Nov</text><text x="352" y="180">27 Nov</text>
+        <path d="M38 157 L120 158 L200 159 L280 159 L320 158 L332 152 L344 138 L356 150 L366 140 L376 92 L388 20 L388 160 L38 160Z" fill="rgba(255,79,163,.12)"/>
+        <polyline fill="none" stroke="var(--pink)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="38,157 120,158 200,159 280,159 320,158 332,152 344,138 356,150 366,140 376,92 388,20"/>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>Viewers by content type</h3>
+      <div class="bars">
+        <div class="bar"><span>Posts</span><span class="t"><i style="width:19%;background:var(--cobalt)"></i><i style="width:43%;background:var(--lilac)"></i></span><b>800</b></div>
+        <div class="bar"><span>Reels</span><span class="t"><i style="width:5%;background:var(--cobalt)"></i><i style="width:28%;background:var(--lilac)"></i></span><b>426</b></div>
+        <div class="bar"><span>Stories</span><span class="t"><i style="width:3%;background:var(--cobalt)"></i><i style="width:1%;background:var(--lilac)"></i></span><b>52</b></div>
+        <div class="bar"><span>Live</span><span class="t"></span><b>0</b></div>
+      </div>
+      <div class="legend" style="grid-template-columns:1fr 1fr;gap:0 16px;margin-top:12px">
+        <div class="lg"><span><i style="background:var(--cobalt)"></i>Followers</span></div>
+        <div class="lg"><span><i style="background:var(--lilac)"></i>Non-followers</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Takeaways</h2>
+  <div class="takeaways">
+    <div class="card c-lime"><small>01</small><p>Reels are the growth engine: 27.1K of 27.4K views in 30 days.</p></div>
+    <div class="card c-lilac"><small>02</small><p>Content reached new people: up to 99.3% of views came from non-followers.</p></div>
+    <div class="card c-pink"><small>03</small><p>Strong hooks: the top reel beat the usual skip rate (70.2% vs 74.9%).</p></div>
+  </div>
+
+  <footer><span>Harshil Sharma · Social media &amp; growth</span><span>Source: Instagram Insights · <a href="Instagram-Dashboard_1-1.pdf">original screenshots (PDF)</a></span></footer>
+</div>
+</body>
+</html>
